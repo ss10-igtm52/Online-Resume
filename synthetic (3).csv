@@ -1,0 +1,631 @@
+text,sentiment,template,brand,topic,prediction
+love the smooth ride at dealer,positive,0,Orion,product,positive
+love the smooth ride online,positive,0,Orion,product,positive
+love the smooth ride this week,positive,0,Orion,service,positive
+love the smooth ride online,positive,0,Orion,price,positive
+love the smooth ride at dealer,positive,0,Nova,product,positive
+love the smooth ride today,positive,0,Nova,product,positive
+love the smooth ride this week,positive,0,Atlas,price,positive
+love the smooth ride online,positive,0,Nova,price,positive
+love the smooth ride at dealer,positive,0,Orion,price,positive
+love the smooth ride this week,positive,0,Orion,price,positive
+love the smooth ride online,positive,0,Atlas,product,positive
+love the smooth ride online,positive,0,Atlas,service,positive
+love the smooth ride at dealer,positive,0,Nova,service,positive
+love the smooth ride at dealer,positive,0,Orion,service,positive
+love the smooth ride today,positive,0,Orion,service,positive
+love the smooth ride online,positive,0,Nova,price,positive
+love the smooth ride today,positive,0,Orion,service,positive
+love the smooth ride this week,positive,0,Orion,service,positive
+love the smooth ride online,positive,0,Orion,price,positive
+love the smooth ride online,positive,0,Atlas,price,positive
+love the smooth ride today,positive,0,Orion,service,positive
+love the smooth ride online,positive,0,Atlas,product,positive
+love the smooth ride at dealer,positive,0,Nova,service,positive
+love the smooth ride at dealer,positive,0,Nova,product,positive
+love the smooth ride at dealer,positive,0,Nova,product,positive
+love the smooth ride online,positive,0,Atlas,service,positive
+love the smooth ride online,positive,0,Orion,price,positive
+love the smooth ride today,positive,0,Atlas,price,positive
+love the smooth ride today,positive,0,Nova,product,positive
+love the smooth ride today,positive,0,Orion,price,positive
+love the smooth ride this week,positive,0,Orion,product,positive
+love the smooth ride today,positive,0,Atlas,service,positive
+love the smooth ride online,positive,0,Nova,service,positive
+love the smooth ride online,positive,0,Atlas,service,positive
+love the smooth ride today,positive,0,Nova,price,positive
+excellent service online,positive,1,Nova,price,positive
+excellent service online,positive,1,Orion,product,positive
+excellent service today,positive,1,Nova,price,positive
+excellent service this week,positive,1,Nova,service,positive
+excellent service this week,positive,1,Orion,service,positive
+excellent service online,positive,1,Orion,price,positive
+excellent service at dealer,positive,1,Atlas,service,positive
+excellent service this week,positive,1,Atlas,service,positive
+excellent service online,positive,1,Atlas,price,positive
+excellent service at dealer,positive,1,Orion,price,positive
+excellent service this week,positive,1,Orion,price,positive
+excellent service today,positive,1,Nova,price,positive
+excellent service online,positive,1,Orion,service,positive
+excellent service this week,positive,1,Atlas,price,positive
+excellent service online,positive,1,Atlas,price,positive
+excellent service online,positive,1,Orion,price,positive
+excellent service at dealer,positive,1,Atlas,product,positive
+excellent service today,positive,1,Nova,product,positive
+excellent service online,positive,1,Atlas,product,positive
+excellent service this week,positive,1,Atlas,service,positive
+excellent service at dealer,positive,1,Nova,service,positive
+excellent service today,positive,1,Orion,service,positive
+excellent service at dealer,positive,1,Atlas,service,positive
+excellent service at dealer,positive,1,Atlas,price,positive
+excellent service online,positive,1,Orion,product,positive
+excellent service at dealer,positive,1,Nova,service,positive
+excellent service this week,positive,1,Atlas,price,positive
+excellent service this week,positive,1,Nova,price,positive
+excellent service online,positive,1,Orion,price,positive
+excellent service today,positive,1,Orion,service,positive
+excellent service online,positive,1,Nova,price,positive
+excellent service today,positive,1,Orion,product,positive
+excellent service at dealer,positive,1,Orion,price,positive
+excellent service today,positive,1,Atlas,service,positive
+excellent service at dealer,positive,1,Nova,price,positive
+great value this week,positive,2,Nova,service,positive
+great value online,positive,2,Orion,product,positive
+great value at dealer,positive,2,Nova,product,positive
+great value today,positive,2,Atlas,product,positive
+great value this week,positive,2,Nova,product,positive
+great value online,positive,2,Orion,price,positive
+great value today,positive,2,Atlas,price,positive
+great value at dealer,positive,2,Nova,product,positive
+great value online,positive,2,Orion,product,positive
+great value today,positive,2,Orion,service,positive
+great value today,positive,2,Nova,service,positive
+great value online,positive,2,Nova,price,positive
+great value today,positive,2,Nova,price,positive
+great value online,positive,2,Atlas,price,positive
+great value today,positive,2,Atlas,product,positive
+great value this week,positive,2,Nova,price,positive
+great value online,positive,2,Nova,product,positive
+great value online,positive,2,Orion,product,positive
+great value today,positive,2,Atlas,product,positive
+great value this week,positive,2,Orion,service,positive
+great value online,positive,2,Atlas,product,positive
+great value this week,positive,2,Atlas,service,positive
+great value this week,positive,2,Orion,product,positive
+great value at dealer,positive,2,Orion,service,positive
+great value at dealer,positive,2,Nova,product,positive
+great value this week,positive,2,Orion,service,positive
+great value today,positive,2,Atlas,price,positive
+great value online,positive,2,Nova,service,positive
+great value today,positive,2,Orion,price,positive
+great value at dealer,positive,2,Orion,price,positive
+great value at dealer,positive,2,Orion,product,positive
+great value today,positive,2,Atlas,product,positive
+great value today,positive,2,Atlas,price,positive
+great value online,positive,2,Nova,product,positive
+great value this week,positive,2,Atlas,price,positive
+very happy with quality online,positive,3,Orion,service,positive
+very happy with quality today,positive,3,Atlas,price,positive
+very happy with quality at dealer,positive,3,Orion,service,positive
+very happy with quality this week,positive,3,Atlas,product,positive
+very happy with quality today,positive,3,Nova,product,positive
+very happy with quality this week,positive,3,Orion,service,positive
+very happy with quality at dealer,positive,3,Atlas,price,positive
+very happy with quality online,positive,3,Nova,service,positive
+very happy with quality at dealer,positive,3,Orion,price,positive
+very happy with quality at dealer,positive,3,Orion,price,positive
+very happy with quality today,positive,3,Orion,product,positive
+very happy with quality today,positive,3,Atlas,service,positive
+very happy with quality online,positive,3,Orion,price,positive
+very happy with quality at dealer,positive,3,Orion,service,positive
+very happy with quality at dealer,positive,3,Nova,service,positive
+very happy with quality online,positive,3,Nova,product,positive
+very happy with quality at dealer,positive,3,Atlas,service,positive
+very happy with quality at dealer,positive,3,Atlas,price,positive
+very happy with quality this week,positive,3,Orion,price,positive
+very happy with quality today,positive,3,Nova,service,positive
+very happy with quality today,positive,3,Nova,product,positive
+very happy with quality at dealer,positive,3,Orion,product,positive
+very happy with quality online,positive,3,Nova,service,positive
+very happy with quality online,positive,3,Atlas,product,positive
+very happy with quality this week,positive,3,Orion,product,positive
+very happy with quality today,positive,3,Atlas,service,positive
+very happy with quality at dealer,positive,3,Orion,price,positive
+very happy with quality online,positive,3,Atlas,service,positive
+very happy with quality online,positive,3,Nova,product,positive
+very happy with quality online,positive,3,Nova,service,positive
+very happy with quality online,positive,3,Nova,product,positive
+very happy with quality at dealer,positive,3,Nova,price,positive
+very happy with quality today,positive,3,Nova,price,positive
+very happy with quality today,positive,3,Nova,price,positive
+very happy with quality today,positive,3,Orion,product,positive
+impressive performance online,positive,4,Atlas,service,positive
+impressive performance this week,positive,4,Atlas,service,negative
+impressive performance online,positive,4,Nova,price,positive
+impressive performance online,positive,4,Nova,product,positive
+impressive performance at dealer,positive,4,Nova,price,positive
+impressive performance online,positive,4,Atlas,price,positive
+impressive performance this week,positive,4,Nova,service,negative
+impressive performance this week,positive,4,Nova,price,negative
+impressive performance this week,positive,4,Nova,price,negative
+impressive performance online,positive,4,Atlas,price,positive
+impressive performance online,positive,4,Atlas,price,positive
+impressive performance today,positive,4,Orion,price,negative
+impressive performance online,positive,4,Nova,price,positive
+impressive performance this week,positive,4,Orion,service,negative
+impressive performance at dealer,positive,4,Orion,service,positive
+impressive performance online,positive,4,Nova,product,positive
+impressive performance online,positive,4,Atlas,service,positive
+impressive performance online,positive,4,Orion,service,positive
+impressive performance this week,positive,4,Nova,price,negative
+impressive performance at dealer,positive,4,Nova,price,positive
+impressive performance today,positive,4,Orion,price,negative
+impressive performance this week,positive,4,Orion,service,negative
+impressive performance online,positive,4,Orion,service,positive
+impressive performance at dealer,positive,4,Orion,product,positive
+impressive performance at dealer,positive,4,Atlas,product,positive
+impressive performance online,positive,4,Nova,service,positive
+impressive performance at dealer,positive,4,Orion,product,positive
+impressive performance online,positive,4,Atlas,service,positive
+impressive performance at dealer,positive,4,Atlas,price,positive
+impressive performance today,positive,4,Nova,price,negative
+impressive performance today,positive,4,Atlas,price,negative
+impressive performance online,positive,4,Orion,product,positive
+impressive performance online,positive,4,Nova,service,positive
+impressive performance online,positive,4,Orion,service,positive
+impressive performance at dealer,positive,4,Atlas,price,positive
+delighted with support this week,positive,5,Nova,price,negative
+delighted with support online,positive,5,Nova,product,negative
+delighted with support this week,positive,5,Atlas,product,negative
+delighted with support at dealer,positive,5,Atlas,price,negative
+delighted with support at dealer,positive,5,Nova,service,negative
+delighted with support online,positive,5,Orion,service,negative
+delighted with support online,positive,5,Nova,product,negative
+delighted with support this week,positive,5,Atlas,price,negative
+delighted with support today,positive,5,Orion,service,negative
+delighted with support at dealer,positive,5,Orion,price,negative
+delighted with support at dealer,positive,5,Orion,service,negative
+delighted with support at dealer,positive,5,Orion,product,negative
+delighted with support online,positive,5,Orion,price,negative
+delighted with support at dealer,positive,5,Orion,price,negative
+delighted with support at dealer,positive,5,Orion,product,negative
+delighted with support online,positive,5,Nova,service,negative
+delighted with support online,positive,5,Nova,service,negative
+delighted with support at dealer,positive,5,Nova,product,negative
+delighted with support at dealer,positive,5,Nova,service,negative
+delighted with support this week,positive,5,Nova,price,negative
+delighted with support this week,positive,5,Nova,product,negative
+delighted with support online,positive,5,Atlas,product,negative
+delighted with support at dealer,positive,5,Nova,price,negative
+delighted with support online,positive,5,Atlas,product,negative
+delighted with support this week,positive,5,Nova,service,negative
+delighted with support today,positive,5,Atlas,service,negative
+delighted with support this week,positive,5,Orion,service,negative
+delighted with support at dealer,positive,5,Nova,price,negative
+delighted with support this week,positive,5,Nova,service,negative
+delighted with support this week,positive,5,Orion,service,negative
+delighted with support at dealer,positive,5,Orion,service,negative
+delighted with support this week,positive,5,Nova,service,negative
+delighted with support today,positive,5,Nova,price,negative
+delighted with support this week,positive,5,Orion,product,negative
+delighted with support online,positive,5,Orion,price,negative
+hate the long wait this week,negative,0,Orion,service,negative
+hate the long wait today,negative,0,Atlas,price,negative
+hate the long wait this week,negative,0,Atlas,service,negative
+hate the long wait today,negative,0,Nova,product,negative
+hate the long wait this week,negative,0,Atlas,price,negative
+hate the long wait today,negative,0,Orion,service,negative
+hate the long wait at dealer,negative,0,Orion,service,negative
+hate the long wait today,negative,0,Atlas,product,negative
+hate the long wait this week,negative,0,Atlas,service,negative
+hate the long wait at dealer,negative,0,Atlas,service,negative
+hate the long wait this week,negative,0,Nova,service,negative
+hate the long wait this week,negative,0,Orion,price,negative
+hate the long wait this week,negative,0,Orion,service,negative
+hate the long wait today,negative,0,Atlas,service,negative
+hate the long wait this week,negative,0,Nova,service,negative
+hate the long wait this week,negative,0,Atlas,price,negative
+hate the long wait online,negative,0,Atlas,price,negative
+hate the long wait at dealer,negative,0,Orion,service,negative
+hate the long wait online,negative,0,Atlas,product,negative
+hate the long wait online,negative,0,Atlas,price,negative
+hate the long wait today,negative,0,Atlas,service,negative
+hate the long wait at dealer,negative,0,Atlas,service,negative
+hate the long wait today,negative,0,Orion,product,negative
+hate the long wait today,negative,0,Nova,service,negative
+hate the long wait online,negative,0,Orion,price,negative
+hate the long wait today,negative,0,Nova,product,negative
+hate the long wait today,negative,0,Orion,product,negative
+hate the long wait today,negative,0,Orion,price,negative
+hate the long wait today,negative,0,Nova,service,negative
+hate the long wait this week,negative,0,Orion,service,negative
+hate the long wait this week,negative,0,Atlas,service,negative
+hate the long wait this week,negative,0,Nova,product,negative
+hate the long wait online,negative,0,Orion,service,negative
+hate the long wait this week,negative,0,Nova,product,negative
+hate the long wait online,negative,0,Orion,product,negative
+poor service this week,negative,1,Nova,price,negative
+poor service today,negative,1,Nova,service,negative
+poor service at dealer,negative,1,Orion,price,negative
+poor service online,negative,1,Nova,service,negative
+poor service online,negative,1,Orion,service,negative
+poor service today,negative,1,Nova,product,negative
+poor service this week,negative,1,Atlas,product,negative
+poor service online,negative,1,Atlas,product,negative
+poor service at dealer,negative,1,Atlas,service,negative
+poor service online,negative,1,Orion,service,negative
+poor service at dealer,negative,1,Nova,service,negative
+poor service this week,negative,1,Nova,product,negative
+poor service online,negative,1,Atlas,price,negative
+poor service this week,negative,1,Orion,price,negative
+poor service this week,negative,1,Atlas,price,negative
+poor service online,negative,1,Atlas,service,negative
+poor service this week,negative,1,Nova,product,negative
+poor service today,negative,1,Orion,service,negative
+poor service today,negative,1,Orion,price,negative
+poor service at dealer,negative,1,Atlas,product,negative
+poor service this week,negative,1,Nova,price,negative
+poor service today,negative,1,Nova,product,negative
+poor service this week,negative,1,Orion,price,negative
+poor service today,negative,1,Nova,price,negative
+poor service today,negative,1,Nova,product,negative
+poor service today,negative,1,Orion,product,negative
+poor service this week,negative,1,Atlas,service,negative
+poor service today,negative,1,Orion,service,negative
+poor service this week,negative,1,Nova,product,negative
+poor service this week,negative,1,Nova,price,negative
+poor service at dealer,negative,1,Atlas,service,negative
+poor service this week,negative,1,Atlas,product,negative
+poor service online,negative,1,Nova,product,negative
+poor service at dealer,negative,1,Atlas,price,negative
+poor service online,negative,1,Orion,product,negative
+terrible value at dealer,negative,2,Nova,price,negative
+terrible value this week,negative,2,Orion,service,negative
+terrible value online,negative,2,Atlas,price,negative
+terrible value at dealer,negative,2,Atlas,product,negative
+terrible value online,negative,2,Nova,service,negative
+terrible value online,negative,2,Orion,product,negative
+terrible value this week,negative,2,Orion,price,negative
+terrible value online,negative,2,Nova,service,negative
+terrible value today,negative,2,Atlas,service,negative
+terrible value today,negative,2,Nova,service,negative
+terrible value at dealer,negative,2,Nova,service,negative
+terrible value today,negative,2,Atlas,price,negative
+terrible value at dealer,negative,2,Nova,price,negative
+terrible value today,negative,2,Atlas,service,negative
+terrible value this week,negative,2,Atlas,price,negative
+terrible value online,negative,2,Orion,product,negative
+terrible value today,negative,2,Nova,service,negative
+terrible value today,negative,2,Orion,price,negative
+terrible value today,negative,2,Nova,service,negative
+terrible value this week,negative,2,Nova,product,negative
+terrible value at dealer,negative,2,Atlas,product,negative
+terrible value online,negative,2,Nova,product,negative
+terrible value online,negative,2,Atlas,price,negative
+terrible value this week,negative,2,Atlas,product,negative
+terrible value online,negative,2,Nova,service,negative
+terrible value at dealer,negative,2,Orion,product,negative
+terrible value this week,negative,2,Orion,product,negative
+terrible value today,negative,2,Atlas,product,negative
+terrible value online,negative,2,Atlas,service,negative
+terrible value at dealer,negative,2,Atlas,product,negative
+terrible value today,negative,2,Nova,product,negative
+terrible value today,negative,2,Atlas,product,negative
+terrible value today,negative,2,Nova,price,negative
+terrible value this week,negative,2,Orion,price,negative
+terrible value today,negative,2,Nova,product,negative
+disappointed with quality online,negative,3,Nova,product,negative
+disappointed with quality online,negative,3,Orion,price,negative
+disappointed with quality today,negative,3,Atlas,product,negative
+disappointed with quality this week,negative,3,Orion,product,negative
+disappointed with quality today,negative,3,Orion,price,negative
+disappointed with quality today,negative,3,Orion,product,negative
+disappointed with quality today,negative,3,Atlas,service,negative
+disappointed with quality today,negative,3,Orion,price,negative
+disappointed with quality at dealer,negative,3,Nova,service,negative
+disappointed with quality at dealer,negative,3,Orion,product,negative
+disappointed with quality today,negative,3,Orion,product,negative
+disappointed with quality online,negative,3,Orion,service,negative
+disappointed with quality this week,negative,3,Atlas,price,negative
+disappointed with quality today,negative,3,Atlas,service,negative
+disappointed with quality this week,negative,3,Orion,price,negative
+disappointed with quality online,negative,3,Atlas,product,negative
+disappointed with quality online,negative,3,Atlas,price,negative
+disappointed with quality online,negative,3,Orion,service,negative
+disappointed with quality at dealer,negative,3,Orion,price,negative
+disappointed with quality online,negative,3,Atlas,product,negative
+disappointed with quality online,negative,3,Nova,product,negative
+disappointed with quality this week,negative,3,Orion,product,negative
+disappointed with quality online,negative,3,Atlas,service,negative
+disappointed with quality at dealer,negative,3,Orion,price,negative
+disappointed with quality this week,negative,3,Nova,product,negative
+disappointed with quality at dealer,negative,3,Nova,price,negative
+disappointed with quality this week,negative,3,Atlas,price,negative
+disappointed with quality at dealer,negative,3,Nova,price,negative
+disappointed with quality at dealer,negative,3,Atlas,price,negative
+disappointed with quality at dealer,negative,3,Orion,product,negative
+disappointed with quality at dealer,negative,3,Orion,price,negative
+disappointed with quality this week,negative,3,Atlas,price,negative
+disappointed with quality online,negative,3,Orion,service,negative
+disappointed with quality today,negative,3,Nova,product,negative
+disappointed with quality at dealer,negative,3,Orion,price,negative
+unreliable performance this week,negative,4,Nova,service,negative
+unreliable performance online,negative,4,Atlas,service,positive
+unreliable performance today,negative,4,Orion,service,negative
+unreliable performance today,negative,4,Orion,service,negative
+unreliable performance online,negative,4,Atlas,product,positive
+unreliable performance at dealer,negative,4,Atlas,product,positive
+unreliable performance at dealer,negative,4,Nova,price,positive
+unreliable performance this week,negative,4,Atlas,service,negative
+unreliable performance this week,negative,4,Atlas,product,negative
+unreliable performance today,negative,4,Atlas,product,negative
+unreliable performance online,negative,4,Atlas,price,positive
+unreliable performance this week,negative,4,Atlas,product,negative
+unreliable performance at dealer,negative,4,Nova,price,positive
+unreliable performance at dealer,negative,4,Atlas,service,positive
+unreliable performance online,negative,4,Nova,product,positive
+unreliable performance today,negative,4,Atlas,price,negative
+unreliable performance today,negative,4,Orion,service,negative
+unreliable performance today,negative,4,Nova,service,negative
+unreliable performance this week,negative,4,Atlas,service,negative
+unreliable performance today,negative,4,Orion,service,negative
+unreliable performance today,negative,4,Atlas,service,negative
+unreliable performance today,negative,4,Atlas,service,negative
+unreliable performance this week,negative,4,Nova,service,negative
+unreliable performance this week,negative,4,Nova,product,negative
+unreliable performance today,negative,4,Orion,product,negative
+unreliable performance this week,negative,4,Nova,service,negative
+unreliable performance online,negative,4,Orion,price,positive
+unreliable performance this week,negative,4,Atlas,service,negative
+unreliable performance today,negative,4,Nova,product,negative
+unreliable performance this week,negative,4,Atlas,product,negative
+unreliable performance at dealer,negative,4,Orion,service,positive
+unreliable performance online,negative,4,Nova,price,positive
+unreliable performance this week,negative,4,Nova,product,negative
+unreliable performance today,negative,4,Orion,product,negative
+unreliable performance at dealer,negative,4,Nova,price,positive
+frustrated with support online,negative,5,Orion,price,negative
+frustrated with support online,negative,5,Atlas,service,negative
+frustrated with support at dealer,negative,5,Orion,service,negative
+frustrated with support today,negative,5,Orion,service,negative
+frustrated with support today,negative,5,Orion,price,negative
+frustrated with support online,negative,5,Nova,price,negative
+frustrated with support online,negative,5,Orion,price,negative
+frustrated with support today,negative,5,Nova,service,negative
+frustrated with support online,negative,5,Atlas,price,negative
+frustrated with support this week,negative,5,Atlas,service,negative
+frustrated with support online,negative,5,Nova,price,negative
+frustrated with support this week,negative,5,Atlas,service,negative
+frustrated with support today,negative,5,Orion,service,negative
+frustrated with support at dealer,negative,5,Atlas,service,negative
+frustrated with support online,negative,5,Orion,product,negative
+frustrated with support this week,negative,5,Atlas,price,negative
+frustrated with support this week,negative,5,Nova,service,negative
+frustrated with support at dealer,negative,5,Orion,product,negative
+frustrated with support online,negative,5,Orion,service,negative
+frustrated with support this week,negative,5,Atlas,product,negative
+frustrated with support at dealer,negative,5,Orion,product,negative
+frustrated with support today,negative,5,Nova,price,negative
+frustrated with support online,negative,5,Nova,product,negative
+frustrated with support at dealer,negative,5,Orion,product,negative
+frustrated with support at dealer,negative,5,Atlas,service,negative
+frustrated with support online,negative,5,Orion,service,negative
+frustrated with support at dealer,negative,5,Orion,service,negative
+frustrated with support online,negative,5,Orion,price,negative
+frustrated with support this week,negative,5,Orion,service,negative
+frustrated with support at dealer,negative,5,Orion,service,negative
+frustrated with support online,negative,5,Orion,service,negative
+frustrated with support online,negative,5,Nova,product,negative
+frustrated with support online,negative,5,Nova,price,negative
+frustrated with support at dealer,negative,5,Atlas,service,negative
+frustrated with support online,negative,5,Orion,price,negative
+asked about the ride this week,neutral,0,Orion,price,neutral
+asked about the ride this week,neutral,0,Atlas,price,neutral
+asked about the ride today,neutral,0,Atlas,service,neutral
+asked about the ride at dealer,neutral,0,Orion,service,neutral
+asked about the ride online,neutral,0,Orion,service,neutral
+asked about the ride at dealer,neutral,0,Nova,price,neutral
+asked about the ride today,neutral,0,Atlas,product,neutral
+asked about the ride at dealer,neutral,0,Orion,service,neutral
+asked about the ride today,neutral,0,Nova,service,neutral
+asked about the ride at dealer,neutral,0,Orion,price,neutral
+asked about the ride this week,neutral,0,Nova,service,neutral
+asked about the ride today,neutral,0,Atlas,product,neutral
+asked about the ride at dealer,neutral,0,Atlas,service,neutral
+asked about the ride today,neutral,0,Nova,price,neutral
+asked about the ride today,neutral,0,Nova,service,neutral
+asked about the ride today,neutral,0,Nova,product,neutral
+asked about the ride at dealer,neutral,0,Atlas,product,neutral
+asked about the ride today,neutral,0,Nova,price,neutral
+asked about the ride this week,neutral,0,Atlas,product,neutral
+asked about the ride today,neutral,0,Nova,service,neutral
+asked about the ride online,neutral,0,Orion,price,neutral
+asked about the ride today,neutral,0,Orion,service,neutral
+asked about the ride today,neutral,0,Orion,product,neutral
+asked about the ride online,neutral,0,Atlas,service,neutral
+asked about the ride today,neutral,0,Orion,service,neutral
+asked about the ride online,neutral,0,Atlas,price,neutral
+asked about the ride online,neutral,0,Atlas,service,neutral
+asked about the ride today,neutral,0,Orion,service,neutral
+asked about the ride today,neutral,0,Nova,service,neutral
+asked about the ride this week,neutral,0,Atlas,product,neutral
+asked about the ride today,neutral,0,Nova,product,neutral
+asked about the ride this week,neutral,0,Orion,product,neutral
+asked about the ride this week,neutral,0,Atlas,product,neutral
+asked about the ride online,neutral,0,Atlas,price,neutral
+asked about the ride at dealer,neutral,0,Orion,price,neutral
+service appointment scheduled today,neutral,1,Orion,product,neutral
+service appointment scheduled at dealer,neutral,1,Atlas,price,neutral
+service appointment scheduled online,neutral,1,Nova,product,neutral
+service appointment scheduled today,neutral,1,Orion,price,neutral
+service appointment scheduled at dealer,neutral,1,Nova,service,neutral
+service appointment scheduled online,neutral,1,Nova,price,neutral
+service appointment scheduled online,neutral,1,Orion,product,neutral
+service appointment scheduled this week,neutral,1,Orion,product,neutral
+service appointment scheduled today,neutral,1,Nova,service,neutral
+service appointment scheduled online,neutral,1,Orion,price,neutral
+service appointment scheduled this week,neutral,1,Orion,price,neutral
+service appointment scheduled this week,neutral,1,Atlas,price,neutral
+service appointment scheduled today,neutral,1,Atlas,service,neutral
+service appointment scheduled online,neutral,1,Orion,product,neutral
+service appointment scheduled this week,neutral,1,Atlas,service,neutral
+service appointment scheduled online,neutral,1,Atlas,price,neutral
+service appointment scheduled at dealer,neutral,1,Orion,product,neutral
+service appointment scheduled this week,neutral,1,Orion,service,neutral
+service appointment scheduled at dealer,neutral,1,Orion,service,neutral
+service appointment scheduled today,neutral,1,Orion,product,neutral
+service appointment scheduled this week,neutral,1,Orion,price,neutral
+service appointment scheduled at dealer,neutral,1,Nova,product,neutral
+service appointment scheduled online,neutral,1,Atlas,price,neutral
+service appointment scheduled online,neutral,1,Atlas,price,neutral
+service appointment scheduled this week,neutral,1,Nova,service,neutral
+service appointment scheduled at dealer,neutral,1,Atlas,price,neutral
+service appointment scheduled online,neutral,1,Atlas,price,neutral
+service appointment scheduled online,neutral,1,Atlas,price,neutral
+service appointment scheduled today,neutral,1,Atlas,price,neutral
+service appointment scheduled at dealer,neutral,1,Nova,service,neutral
+service appointment scheduled online,neutral,1,Orion,service,neutral
+service appointment scheduled this week,neutral,1,Nova,product,neutral
+service appointment scheduled at dealer,neutral,1,Orion,service,neutral
+service appointment scheduled online,neutral,1,Nova,service,neutral
+service appointment scheduled today,neutral,1,Orion,service,neutral
+checking the price this week,neutral,2,Nova,product,neutral
+checking the price online,neutral,2,Atlas,product,neutral
+checking the price at dealer,neutral,2,Nova,price,neutral
+checking the price this week,neutral,2,Atlas,product,neutral
+checking the price this week,neutral,2,Nova,product,neutral
+checking the price this week,neutral,2,Atlas,service,neutral
+checking the price today,neutral,2,Orion,price,neutral
+checking the price this week,neutral,2,Orion,product,neutral
+checking the price this week,neutral,2,Nova,price,neutral
+checking the price online,neutral,2,Nova,price,neutral
+checking the price at dealer,neutral,2,Orion,product,neutral
+checking the price this week,neutral,2,Nova,service,neutral
+checking the price online,neutral,2,Orion,service,neutral
+checking the price at dealer,neutral,2,Nova,price,neutral
+checking the price online,neutral,2,Orion,price,neutral
+checking the price this week,neutral,2,Nova,service,neutral
+checking the price at dealer,neutral,2,Orion,product,neutral
+checking the price online,neutral,2,Orion,service,neutral
+checking the price online,neutral,2,Nova,price,neutral
+checking the price at dealer,neutral,2,Nova,service,neutral
+checking the price at dealer,neutral,2,Nova,service,neutral
+checking the price this week,neutral,2,Orion,service,neutral
+checking the price today,neutral,2,Orion,product,neutral
+checking the price online,neutral,2,Atlas,service,neutral
+checking the price this week,neutral,2,Orion,price,neutral
+checking the price this week,neutral,2,Atlas,product,neutral
+checking the price today,neutral,2,Orion,product,neutral
+checking the price at dealer,neutral,2,Orion,service,neutral
+checking the price today,neutral,2,Nova,service,neutral
+checking the price online,neutral,2,Orion,price,neutral
+checking the price at dealer,neutral,2,Orion,service,neutral
+checking the price at dealer,neutral,2,Orion,service,neutral
+checking the price online,neutral,2,Nova,service,neutral
+checking the price this week,neutral,2,Orion,product,neutral
+checking the price today,neutral,2,Orion,service,neutral
+quality specifications listed this week,neutral,3,Atlas,service,neutral
+quality specifications listed at dealer,neutral,3,Orion,product,neutral
+quality specifications listed today,neutral,3,Nova,service,neutral
+quality specifications listed today,neutral,3,Orion,product,neutral
+quality specifications listed at dealer,neutral,3,Nova,service,neutral
+quality specifications listed at dealer,neutral,3,Nova,price,neutral
+quality specifications listed online,neutral,3,Atlas,service,neutral
+quality specifications listed today,neutral,3,Nova,product,neutral
+quality specifications listed today,neutral,3,Atlas,price,neutral
+quality specifications listed this week,neutral,3,Orion,product,neutral
+quality specifications listed this week,neutral,3,Orion,service,neutral
+quality specifications listed online,neutral,3,Atlas,price,neutral
+quality specifications listed at dealer,neutral,3,Orion,price,neutral
+quality specifications listed today,neutral,3,Orion,product,neutral
+quality specifications listed this week,neutral,3,Orion,price,neutral
+quality specifications listed at dealer,neutral,3,Nova,price,neutral
+quality specifications listed this week,neutral,3,Orion,product,neutral
+quality specifications listed online,neutral,3,Nova,service,neutral
+quality specifications listed this week,neutral,3,Nova,service,neutral
+quality specifications listed today,neutral,3,Nova,product,neutral
+quality specifications listed online,neutral,3,Nova,service,neutral
+quality specifications listed today,neutral,3,Atlas,price,neutral
+quality specifications listed online,neutral,3,Nova,product,neutral
+quality specifications listed online,neutral,3,Nova,price,neutral
+quality specifications listed at dealer,neutral,3,Atlas,product,neutral
+quality specifications listed this week,neutral,3,Atlas,product,neutral
+quality specifications listed today,neutral,3,Nova,service,neutral
+quality specifications listed at dealer,neutral,3,Atlas,service,neutral
+quality specifications listed at dealer,neutral,3,Orion,price,neutral
+quality specifications listed today,neutral,3,Nova,service,neutral
+quality specifications listed this week,neutral,3,Orion,service,neutral
+quality specifications listed online,neutral,3,Orion,service,neutral
+quality specifications listed at dealer,neutral,3,Atlas,product,neutral
+quality specifications listed online,neutral,3,Orion,price,neutral
+quality specifications listed today,neutral,3,Nova,product,neutral
+performance details requested this week,neutral,4,Atlas,price,negative
+performance details requested online,neutral,4,Atlas,product,positive
+performance details requested at dealer,neutral,4,Nova,product,positive
+performance details requested at dealer,neutral,4,Atlas,service,positive
+performance details requested this week,neutral,4,Atlas,product,negative
+performance details requested online,neutral,4,Orion,product,positive
+performance details requested online,neutral,4,Orion,price,positive
+performance details requested at dealer,neutral,4,Orion,product,positive
+performance details requested at dealer,neutral,4,Nova,product,positive
+performance details requested online,neutral,4,Atlas,service,positive
+performance details requested at dealer,neutral,4,Nova,service,positive
+performance details requested today,neutral,4,Atlas,service,negative
+performance details requested online,neutral,4,Orion,service,positive
+performance details requested online,neutral,4,Nova,price,positive
+performance details requested at dealer,neutral,4,Orion,price,positive
+performance details requested at dealer,neutral,4,Orion,price,positive
+performance details requested at dealer,neutral,4,Atlas,service,positive
+performance details requested this week,neutral,4,Orion,price,negative
+performance details requested this week,neutral,4,Atlas,service,negative
+performance details requested this week,neutral,4,Orion,price,negative
+performance details requested at dealer,neutral,4,Orion,product,positive
+performance details requested today,neutral,4,Nova,price,negative
+performance details requested this week,neutral,4,Orion,product,negative
+performance details requested at dealer,neutral,4,Atlas,price,positive
+performance details requested this week,neutral,4,Atlas,service,negative
+performance details requested at dealer,neutral,4,Atlas,product,positive
+performance details requested today,neutral,4,Nova,service,negative
+performance details requested at dealer,neutral,4,Orion,product,positive
+performance details requested this week,neutral,4,Orion,price,negative
+performance details requested at dealer,neutral,4,Orion,service,positive
+performance details requested today,neutral,4,Nova,product,negative
+performance details requested today,neutral,4,Atlas,service,negative
+performance details requested this week,neutral,4,Atlas,product,negative
+performance details requested online,neutral,4,Atlas,service,positive
+performance details requested today,neutral,4,Orion,price,negative
+support hours listed today,neutral,5,Orion,service,neutral
+support hours listed at dealer,neutral,5,Atlas,price,neutral
+support hours listed this week,neutral,5,Orion,service,neutral
+support hours listed online,neutral,5,Orion,service,neutral
+support hours listed this week,neutral,5,Orion,price,neutral
+support hours listed online,neutral,5,Atlas,price,neutral
+support hours listed today,neutral,5,Nova,price,neutral
+support hours listed today,neutral,5,Nova,product,neutral
+support hours listed today,neutral,5,Nova,service,neutral
+support hours listed online,neutral,5,Orion,service,neutral
+support hours listed this week,neutral,5,Atlas,product,neutral
+support hours listed today,neutral,5,Orion,service,neutral
+support hours listed online,neutral,5,Atlas,price,neutral
+support hours listed today,neutral,5,Nova,service,neutral
+support hours listed online,neutral,5,Atlas,product,neutral
+support hours listed this week,neutral,5,Atlas,service,neutral
+support hours listed online,neutral,5,Atlas,price,neutral
+support hours listed at dealer,neutral,5,Nova,product,neutral
+support hours listed this week,neutral,5,Orion,product,neutral
+support hours listed this week,neutral,5,Orion,service,neutral
+support hours listed online,neutral,5,Nova,product,neutral
+support hours listed at dealer,neutral,5,Atlas,product,neutral
+support hours listed this week,neutral,5,Atlas,service,neutral
+support hours listed at dealer,neutral,5,Orion,service,neutral
+support hours listed this week,neutral,5,Orion,product,neutral
+support hours listed this week,neutral,5,Nova,price,neutral
+support hours listed this week,neutral,5,Nova,price,neutral
+support hours listed at dealer,neutral,5,Orion,product,neutral
+support hours listed at dealer,neutral,5,Orion,service,neutral
+support hours listed online,neutral,5,Orion,service,neutral
+support hours listed this week,neutral,5,Orion,service,neutral
+support hours listed this week,neutral,5,Nova,product,neutral
+support hours listed today,neutral,5,Atlas,service,neutral
+support hours listed online,neutral,5,Atlas,price,neutral
+support hours listed online,neutral,5,Nova,service,neutral
